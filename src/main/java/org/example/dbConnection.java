@@ -8,7 +8,7 @@ import java.sql.ResultSet;
 public class dbConnection {
     private static String jdbcURL = "jdbc:postgresql://localhost:5432/httpserver";
     private static String username = "postgres";
-    private static String password = "***REMOVED***";
+    private static String password = System.getenv("DB_PASSWORD");
     private static Connection connection;
     public static void getConnection() {
         try {
